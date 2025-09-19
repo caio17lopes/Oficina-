@@ -1,0 +1,32 @@
+# Arquivo .gitignore para o projeto Sistema Oficina
+
+# Ambientes Virtuais do Python
+# Nunca envie sua pasta de ambiente virtual. Ela pode ser recriada com o requirements.txt
+venv/
+.venv/
+
+# Arquivos de cache e compilados do Python
+# São gerados automaticamente e não são necessários no repositório
+__pycache__/
+*.pyc
+
+# Banco de dados
+# Contém dados de clientes e não deve ser versionado com o código.
+# Cada instalação do app deve ter seu próprio banco de dados.
+*.db
+*.sqlite3
+
+# Credenciais de Autenticação (MUITO IMPORTANTE E SECRETO!)
+# Estes arquivos contêm chaves secretas. NUNCA devem ser enviados para o GitHub.
+token.json
+credentials.json
+
+# Pastas e arquivos de build do PyInstaller
+# São gerados ao criar o executável e não fazem parte do código-fonte.
+build/
+dist/
+*.spec
+
+# Arquivos de configuração de Editores de Código (Opcional, mas boa prática)
+.vscode/
+.idea/
